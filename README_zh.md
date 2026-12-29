@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-cover-zh.webp" alt="PersonaBench 设计文档：圆规正在画出半张面具" width="100%">
+</p>
+
 # LLM 拟人化自动评测系统
 
 **这里是设计文档，可运行的代码在 [PersonaBench](https://github.com/MavCui/LLM-Personification-Eval)。**

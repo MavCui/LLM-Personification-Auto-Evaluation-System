@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-cover.webp" alt="Drafting PersonaBench: a compass drawing half of a mask" width="100%">
+</p>
+
 # LLM Personification Auto-Evaluation System
 
 **This is the design document. The working code is in [PersonaBench](https://github.com/MavCui/LLM-Personification-Eval).**
